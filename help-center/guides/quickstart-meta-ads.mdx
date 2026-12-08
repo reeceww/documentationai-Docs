@@ -5,46 +5,78 @@ description: How an approved video becomes a paused draft ad in your own Meta ad
 
 ## What this does
 
-Publishing takes an approved video and creates a real ad in **your** Meta ad account, with the creative uploaded and the ad wired to an adset.
+Publishing takes an approved video and creates a real ad in **your** Meta ad account, with the creative uploaded and the ad wired to an ad set.
 
 <Callout kind="alert">
-  Ads are created **paused**. Hotline never turns an ad on, never sets a budget and never changes a bid. Nothing here can start spending your money.
+  Ads are created **paused**. Hotline never turns an ad on, and never changes the budget or bid of anything already in your account. The only budget it sets is one you type in for a new ad set, which is created paused too. Nothing here can start spending your money.
 </Callout>
 
 ## Before you start
 
-- Meta connected in **Settings**, with an ad account selected
+- Meta connected in **Settings**, then **Integrations**, with an ad account and a Facebook Page chosen
 - A video in **Content** with the status Approved
 
 ## Publish one video
 
+Everything happens on one page: the ad account, where the ad sits, the ad itself and its copy.
+
 <Steps>
   <Step title="Open the approved video" icon="play-circle">
-    In **Content**, find the approved creative you want to run.
+    In **Content**, find the approved creative you want to run and choose **Upload to Meta**.
   </Step>
 
-  <Step title="Choose Upload to Meta" icon="send">
-    Set the **Ad Account** and the **Ad Name**. The ad name is what you will see in Ads Manager, so name it the way your account is already organised.
-  </Step>
+  <Step title="Choose the campaign and ad set" icon="layers">
 
-  <Step title="Decide where it sits" icon="layers">
+  Pick the campaign, then where the ad sits:
 
-  Three options, depending on what you are doing:
+  - **Copy an ad set**, copy an existing ad set's targeting and put the new ad in the copy. The usual choice for testing a new creative against a proven audience.
+  - **Start fresh**, build a new ad set from your own choices: countries, age, gender, audiences and placements. Offered in Sales campaigns only. If the campaign has no budget of its own, you set the new ad set's daily budget here.
+  - **Existing ad set**, drop the ad into an ad set that is already running.
 
-  - **Duplicate Adset**, copy an existing adset's targeting and put the new ad in the copy. The usual choice for testing a new creative against a proven audience.
-  - **Existing Adset**, drop the ad into an adset that is already running.
-  - **Use Template**, build the adset from a saved template.
+  Or build from a saved ad set template instead.
 
   </Step>
 
-  <Step title="Publish" icon="check">
+  <Step title="Write the ad" icon="type">
+
+  | Field | What it is |
+  |---|---|
+  | Primary text | The text above the video |
+  | Headline and Description | The lines under it |
+  | Button | The call to action |
+  | Website URL | Where the ad sends people |
+  | URL parameters | Tracking appended to that URL, such as UTM tags |
+
+  Then choose which of Meta's enhancements to allow. Every field starts from your saved defaults, so most uploads need only the name and anything you want to change.
+
+  </Step>
+
+  <Step title="Upload paused creative to Meta" icon="check">
     Hotline uploads the video, creates the creative, and creates the ad paused. It then appears in Ads Manager ready for you to review and switch on.
   </Step>
 </Steps>
 
+<Callout kind="tip">
+  Set your defaults once in **Settings**, then **Meta Config**: copy, website, URL parameters and enhancements. Each upload still lets you change them for that ad.
+</Callout>
+
 ## Publish several at once
 
-Bulk upload takes a set of approved creatives in one pass, which is how a batch of variants normally ships. The same choices apply, made once for the batch.
+Select several approved creatives and choose **Upload to Meta** to send a batch in one pass, which is how a set of variants normally ships.
+
+A batch can fill up to ten ad sets, each set up the same three ways. Drag ads between ad sets to arrange them, give each ad its own name and copy or let it take the defaults, and choose one set of enhancements for the batch. The button counts what it is about to do: **Upload 6 paused creatives to Meta**.
+
+## Partnership ads
+
+An ad can run as a partnership ad under the creator's own Instagram handle as well as your brand's. The switch is in the uploader, with choices for which identity leads and which the header shows.
+
+The partner is always the creator who made the video, and only once they have approved your brand. Nothing in the uploader can put another creator's name on an ad.
+
+## Linking an ad that already exists
+
+If a creator's video is already running in an ad you made outside Hotline, owners and admins can link the two from the approved creative's menu, so its spend and sales attach to that video and the creator earns on them.
+
+The ad has to be in the workspace's connected ad account, and Meta has to confirm it exists. An ad already linked to another creative is refused, and the dialog names the creator who will earn before you confirm.
 
 ## After it is live
 

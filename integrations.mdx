@@ -29,28 +29,28 @@ The one integration the product does not work without. It publishes your approve
 
 Hotline creates ads in your ad account **paused**. Nothing it publishes can spend money until a person turns it on in Meta.
 
-It reads spend, impressions, clicks, reach, video plays, purchases and purchase value for the ads it created, every two hours, and attaches them to the video and creator behind each ad.
+It reads spend, impressions, clicks, reach, video plays, purchases and purchase value every two hours for the ads it created, and for any existing ad you have linked to a creative, and attaches them to the video and creator behind each ad.
 
 ### Permissions requested
 
 | Permission | Why |
 |---|---|
 | `ads_read` | Read performance for the ads Hotline created |
-| `ads_management` | Create the ad, its creative and its adset |
+| `ads_management` | Create the ad, its creative and its ad set |
 | `business_management` | Resolve which ad accounts you have access to |
 | `pages_read_engagement`, `pages_show_list` | Identify the Page an ad runs from |
 | `instagram_basic` | Read the linked Instagram account |
 | `instagram_branded_content_ads_brand` | Run partnership ads under a creator's handle, when enabled |
 
 <Callout kind="info">
-  Your ad account, pixel and audiences stay yours. Hotline never sets a budget, never changes a bid, and never turns an ad on.
+  Your ad account, pixel and audiences stay yours. Hotline never changes the budget or bid of anything already in your account, and never turns an ad on. The only budget it sets is one you enter yourself for a new ad set, and that ad set is created paused.
 </Callout>
 
 ### Connecting
 
 <Steps>
   <Step title="Open Settings" icon="settings">
-    Find the Meta card in **Settings**.
+    Find the Meta card in **Settings**, then **Integrations**.
   </Step>
   <Step title="Authorise" icon="shield">
     Sign in to Meta and grant access. Revoking access later leaves ads already published running; they simply stop reporting back into Hotline.
@@ -58,7 +58,14 @@ It reads spend, impressions, clicks, reach, video plays, purchases and purchase 
   <Step title="Choose the ad account" icon="link">
     Pick the ad account this workspace publishes into and reads from.
   </Step>
+  <Step title="Choose the Facebook Page" icon="flag">
+    Pick the Page your ads run from. If the login shares only one, it is chosen for you.
+  </Step>
 </Steps>
+
+### Keeping it connected
+
+Meta's access expires. The Meta card shows **Reconnect due** a week beforehand, and every owner and admin is told. If Meta refuses the connection outright, the card shows **Reconnect needed**, a banner appears, and syncing pauses for that workspace rather than failing silently. Reconnecting picks it straight back up.
 
 ## Shopify
 

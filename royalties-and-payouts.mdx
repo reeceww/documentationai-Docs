@@ -73,7 +73,13 @@ Once a video **goes live as an ad in Meta**, those terms are locked for good. No
   The lock is a money rule, not only a promise. The nightly accrual prices every ad day that has no figure yet, however old, and under a revenue share a day with no sales stays open in case a sale is attributed to it later. Switching a live video to a delivery model would pay that whole backlog at once.
 </Callout>
 
-A **payout cap** is the most a single video can ever earn. It is shared across every ad running that video, so duplicating a creative into four adsets does not multiply what it can pay out.
+A **payout cap** is the most a single video can ever earn. It is shared across every ad running that video, so duplicating a creative into four ad sets does not multiply what it can pay out.
+
+A creator's terms can set their own cap, use the workspace's, or be **Uncapped**. On a single video, owners and admins can **Remove cap** from its Terms panel.
+
+<Callout kind="info">
+  Removing a cap is the one change allowed on a video that is already live. It can only raise what the video pays from then on, and days already capped stay at what they paid.
+</Callout>
 
 ## From earning to bank account
 
@@ -91,9 +97,19 @@ Royalties accrue once a day, against the terms frozen on each video, stopping at
 
 ## Pay runs
 
-A pay run is the brand paying. It charges you the creators' royalties plus Stripe's processing cost for the rail, and moves the money into each creator's Hotline balance.
+A pay run is the brand paying. It charges you the creators' royalties plus the processing cost, and moves the money into each creator's Hotline balance. Hotline never pays the processing fee and never keeps any of it.
 
-The rail is decided by your payout currency: **BECS Direct Debit for Australian dollars, card for everything else**. BECS costs materially less and is capped, but it is a delayed method, so the debit clears about two business days after you authorise it rather than immediately.
+### How you can pay
+
+| Method | Currency | How it clears |
+|---|---|---|
+| Bank debit | AUD | The default. Clears about two business days after you authorise it |
+| PayTo | AUD | Approved in your banking app, clears in about a minute. Up to A$10,000 a run |
+| Card | Any | Immediately |
+
+Australian dollar runs can use any of the three; every other currency pays by card. Bank debit is the only method that can be saved for [automatic pay runs](#automatic-pay-runs), so a scheduled run always uses it in AUD.
+
+Every method is quoted at the same standard processing fee, and paying by bank takes a discount off it, shown in the dialog and on the checkout. Card is never surcharged.
 
 <Callout kind="info">
   Hotline collects from the brand before it pays creators, so it never fronts the money. A creator's balance is credited when your payment succeeds, and settles to available two days later.
@@ -109,9 +125,11 @@ The rail is decided by your payout currency: **BECS Direct Debit for Australian 
     Tick the creators you want in this run. A single run cannot mix currencies.
   </Step>
   <Step title="Pay" icon="credit-card">
-    Hotline prices the run, locks those earnings so a second run cannot claim them, and hands you a Stripe checkout page.
+    Choose how to pay. Hotline prices the run, locks those earnings so a second run cannot claim them, and hands you a Stripe checkout page.
   </Step>
 </Steps>
+
+If you leave the checkout without paying, the run waits at **Awaiting payment** rather than vanishing. **Continue to payment** picks it up again, and **Cancel pay run** closes the checkout and releases the earnings so they can go into another run.
 
 ### Automatic pay runs
 
